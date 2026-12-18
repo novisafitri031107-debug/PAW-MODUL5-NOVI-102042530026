@@ -18,10 +18,6 @@ return Application::configure(basePath: dirname(__DIR__))
         ]);
         $middleware->trustProxies(at: '*');
     })
-<<<<<<< HEAD
-    ->withExceptions(function (Exceptions $exceptions) {
-=======
     ->withExceptions(function (Exceptions $exceptions): void {
->>>>>>> 3e892b7b79072824ae9908ffd82cb804751c4560
         //
     })->create();
